@@ -1,0 +1,56 @@
+.option-with-description {
+  border-bottom: 1px solid var(--line);
+}
+
+.option-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.option-heading .option {
+  border-bottom: 0;
+}
+
+.description-toggle {
+  display: grid;
+  width: 48px;
+  min-height: 48px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.description-toggle:hover {
+  background: rgb(0 0 0 / 6%);
+}
+
+.option-heading.selected .description-toggle:hover {
+  background: rgb(255 255 255 / 12%);
+}
+
+.description-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+.description-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.description-toggle[aria-expanded="true"]::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.option-description {
+  margin: 0;
+  padding: 0.75rem 0.9rem 1rem 2.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
