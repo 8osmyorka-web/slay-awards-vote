@@ -8,7 +8,7 @@ const clipsByNomination = new Map([
   {name:'Тимофей Шевченко',src:'videos/02-shevchenko.mp4'},
   {name:'Тимур Юревич',src:'videos/03-timur.mp4'},
   {name:'Даниил Погребнев',src:'videos/04-pogrebnev.mp4'},
-  {name:'Марк Статкевич',src:'videos/05-mark.mp4'},
+  {name:'Марк Статкевич',src:'videos/05-mark-dec07.mp4'},
   {name:'Стас Юревич',src:'videos/06-stas-yurevich.mp4'}
  ]],
  [8, [
